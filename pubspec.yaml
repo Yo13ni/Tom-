@@ -1,0 +1,37 @@
+name: tom
+description: "A beautiful cat gallery app"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  cached_network_image: ^3.3.0
+  photo_manager: ^3.0.1  # ✅ This package actually works!
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1  # ✅ Add this
+
+flutter:
+  uses-material-design: true
+
+# ✅ Add this flutter_launcher_icons configuration
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/cat.jpg"  # Path to your icon image
+  # Optional: You can specify different icons for different platforms
+  # android: "assets/icon/icon_android.png"
+  # ios: "assets/icon/icon_ios.png"
+  # Optional: Adjust background color for adaptive icons (Android)
+  # adaptive_icon_background: "#000000"
+  # adaptive_icon_foreground: "assets/icon/icon_foreground.png"
